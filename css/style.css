@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.card {
+  width: 300px;
+  height: 400px;
+  background-color: aliceblue;
+}
+
+.cardimg {
+  width: 100%;
+  height: auto;
+}
+
+.cardcontent {
+  padding: 15px;
+}
+
+.cardcontent h1 {
+  text-align: center;
+  line-height: 1.8;
+}
+
+.cardcontent p {
+  text-align: justify;
+  padding-bottom: 10px;
+}
+
+.cardcontent button {
+  border: none;
+  padding: 5px 15px;
+  background-color: antiquewhite;
+  border-radius: 3px;
+  transition: all 0.5s;
+}
+
+.cardcontent button:hover {
+  background-color: rebeccapurple;
+  color: white;
+}
